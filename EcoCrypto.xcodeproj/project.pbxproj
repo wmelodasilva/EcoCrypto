@@ -29,12 +29,32 @@
 		E24F0F932F78B9C0002E2A98 /* EcoCryptoUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = EcoCryptoUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedRootGroup section */
-		E24F0F7E2F78B9BD002E2A98 /* EcoCrypto */ = {
-			isa = PBXFileSystemSynchronizedRootGroup;
-			path = EcoCrypto;
-			sourceTree = "<group>";
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		E24F0FBE2F78BAC2002E2A98 /* Exceptions for "EcoCrypto" folder in "EcoCrypto" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				EcoCryptoApp.swift,
+				Models/Crypto.swift,
+				Services/CryptoService.swift,
+				ViewModels/CryptoViewModel.swift,
+				Views/ContentView.swift,
+			);
+			target = E24F0F7B2F78B9BD002E2A98 /* EcoCrypto */;
 		};
+		E24F0FBF2F78BAC2002E2A98 /* Exceptions for "EcoCrypto" folder in "EcoCryptoUITests" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				EcoCryptoApp.swift,
+				Info.plist,
+				Views/ContentView.swift,
+			);
+			target = E24F0F922F78B9C0002E2A98 /* EcoCryptoUITests */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
 		E24F0F8C2F78B9C0002E2A98 /* EcoCryptoTests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = EcoCryptoTests;
@@ -43,6 +63,15 @@
 		E24F0F962F78B9C0002E2A98 /* EcoCryptoUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			path = EcoCryptoUITests;
+			sourceTree = "<group>";
+		};
+		E24F0FBA2F78BAC1002E2A98 /* EcoCrypto */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				E24F0FBE2F78BAC2002E2A98 /* Exceptions for "EcoCrypto" folder in "EcoCrypto" target */,
+				E24F0FBF2F78BAC2002E2A98 /* Exceptions for "EcoCrypto" folder in "EcoCryptoUITests" target */,
+			);
+			path = EcoCrypto;
 			sourceTree = "<group>";
 		};
 /* End PBXFileSystemSynchronizedRootGroup section */
@@ -75,7 +104,7 @@
 		E24F0F732F78B9BD002E2A98 = {
 			isa = PBXGroup;
 			children = (
-				E24F0F7E2F78B9BD002E2A98 /* EcoCrypto */,
+				E24F0FBA2F78BAC1002E2A98 /* EcoCrypto */,
 				E24F0F8C2F78B9C0002E2A98 /* EcoCryptoTests */,
 				E24F0F962F78B9C0002E2A98 /* EcoCryptoUITests */,
 				E24F0F7D2F78B9BD002E2A98 /* Products */,
@@ -106,9 +135,6 @@
 			buildRules = (
 			);
 			dependencies = (
-			);
-			fileSystemSynchronizedGroups = (
-				E24F0F7E2F78B9BD002E2A98 /* EcoCrypto */,
 			);
 			name = EcoCrypto;
 			packageProductDependencies = (
@@ -155,6 +181,7 @@
 			);
 			fileSystemSynchronizedGroups = (
 				E24F0F962F78B9C0002E2A98 /* EcoCryptoUITests */,
+				E24F0FBA2F78BAC1002E2A98 /* EcoCrypto */,
 			);
 			name = EcoCryptoUITests;
 			packageProductDependencies = (
@@ -394,6 +421,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EcoCrypto/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
@@ -436,6 +464,7 @@
 				ENABLE_PREVIEWS = YES;
 				ENABLE_USER_SELECTED_FILES = readonly;
 				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = EcoCrypto/Info.plist;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphoneos*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSceneManifest_Generation[sdk=iphonesimulator*]" = YES;
 				"INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents[sdk=iphoneos*]" = YES;
