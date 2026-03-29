@@ -21,7 +21,7 @@ struct ContentView: View {
                         .foregroundColor(.red)
                 } else{
                     List(viewModel.cryptos) { crypto in
-                        Text(crypto.name)
+                        CryptoCardView(crypto: crypto)
                     }
                 }
             }

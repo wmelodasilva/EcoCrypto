@@ -39,6 +39,7 @@
 				Services/CryptoService.swift,
 				ViewModels/CryptoViewModel.swift,
 				Views/ContentView.swift,
+				Views/CryptoCardView.swift,
 			);
 			target = E24F0F7B2F78B9BD002E2A98 /* EcoCrypto */;
 		};
@@ -49,6 +50,7 @@
 				EcoCryptoApp.swift,
 				Info.plist,
 				Views/ContentView.swift,
+				Views/CryptoCardView.swift,
 			);
 			target = E24F0F922F78B9C0002E2A98 /* EcoCryptoUITests */;
 		};
